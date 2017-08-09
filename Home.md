@@ -40,3 +40,10 @@ Below is a list of every HFX feature hyperlinked to it's appropriate Wiki page:
   * [Allow YouTube Fullscreen](https://github.com/xadamxk/HFX/wiki/Thread-Changes#allow-youtube-fullscreen)
   * [Show Blocked User's Posts](https://github.com/xadamxk/HFX/wiki/Thread-Changes#show-blocked-users-posts)
   * [Hide Blocked User's Posts](https://github.com/xadamxk/HFX/wiki/Thread-Changes#hide-blocked-users-posts)
+
+[Forum Changes](https://github.com/xadamxk/HFX/wiki/Forum-Changes)
+* [Online Sorting](https://github.com/xadamxk/HFX/wiki/Forum-Changes#online-sorting)
+* [Advanced Thread Rating in Forums](https://github.com/xadamxk/HFX/wiki/Forum-Changes#advanced-thread-rating-in-forums)
+* [Enhanced SYT](https://github.com/xadamxk/HFX/wiki/Forum-Changes#enhanced-syt)
+* [Hide Closed Threads](https://github.com/xadamxk/HFX/wiki/Forum-Changes#hide-closed-threads)
+* [Hide Thread Ratings in Forums](https://github.com/xadamxk/HFX/wiki/Forum-Changes#hide-thread-ratings-in-forums)
