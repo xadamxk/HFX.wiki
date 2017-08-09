@@ -1,0 +1,15 @@
+# PM Changes
+### PM From Post
+* Allows you to PM someone directly from a post (Co-Author: Xerotix).
+* Automatically adds a quote of the post to the PM.
+* Automatically adds the thread's title to the PM title.
+### Quote Stripping
+* Removes all but the last quote in a PM conversation.
+### PM Salutation
+* Allows you to add your very own salutation to private messages.
+* Use {user} to reference the recipient's username.
+### PM Signature
+* Allows you to add your very own signature to private messages.
+* Use ||| as a line break to have multiple lines in signature.
+### Deny PM Receipt in Alert Notice
+* Allows you to deny the read receipt of a private message.
