@@ -8,4 +8,4 @@
 ### Hide Closed Threads
 * Removes all closed threads in forums.
 ### Hide Thread Ratings in Forums
-* Hides thread rating information (Overrides [Advanced Thread Rating in Forums](https://github.com/xadamxk/HFX/wiki/Forum-Changes#Advanced-Thread-Rating-in-Forums)).
+* Hides thread rating information (Overrides [Advanced Thread Rating in Forums](https://github.com/xadamxk/HFX/wiki/Forum-Changes#advanced-thread-rating-in-forums)).
