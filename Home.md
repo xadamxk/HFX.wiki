@@ -4,7 +4,7 @@ HFX has many new and exciting features that some users may not know about.
 
 ***
 
-Below is a list of every HFX feature hyperlinked to it's appropriate Wiki page:
+Below is a list of every HFX feature(34) hyperlinked to it's appropriate Wiki page:
 
 [General Changes](https://github.com/xadamxk/HFX/wiki/General-Changes)
 * [Hide Postbit Attributes](https://github.com/xadamxk/HFX/wiki/General-Changes#hide-postbit-attributes)
