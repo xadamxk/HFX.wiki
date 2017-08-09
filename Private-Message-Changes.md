@@ -12,4 +12,4 @@
 * Allows you to add your very own signature to private messages.
 * Use ||| as a line break to have multiple lines in signature.
 ### Deny PM Receipt in Alert Notice
-* Allows you to deny the read receipt of a private message.
+* Allows you to deny the read receipt of a private message (Original Author: Emylbus).
