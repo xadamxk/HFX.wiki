@@ -1,6 +1,6 @@
 # PM Changes
 ### PM From Post
-* Allows you to PM someone directly from a post (Co-Author: Xerotix).
+* Allows you to PM someone directly from a post (Co-Author: Xerotic).
 * Automatically adds a quote of the post to the PM.
 * Automatically adds the thread's title to the PM title.
 ### Quote Stripping
