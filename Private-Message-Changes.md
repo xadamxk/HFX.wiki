@@ -7,7 +7,7 @@
 * Removes all but the last quote in a PM conversation.
 ### PM Salutation
 * Allows you to add your very own salutation to private messages.
-* Use {user} to reference the recipient's username.
+* Use {user} to reference the recipient's username(ie 'Hello {user},').
 ### PM Signature
 * Allows you to add your very own signature to private messages.
 * Use ||| as a line break to have multiple lines in signature.
