@@ -1,6 +1,6 @@
 # Global Changes
 ### Hide Location
-* Hides your location from the 'Who's Online List'.
+* Hides your location from the 'Who's Online List' (Original Author: Emylbus).
 * Your location will point to: _https://www.hackforums.net/misc.php_
 ### EasyCite
 * Adds 'cite' button to every page for quick and easy reference.
