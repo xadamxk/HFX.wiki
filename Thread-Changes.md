@@ -25,4 +25,4 @@
 ### Show Blocked User's Posts
 * Automatically shows posts made by users from your blocked list.
 ### Hide Blocked User's Posts
-* Automatically removes all posts made by users from your blocked list (over rides Show Blocked User's Posts).
+* Automatically removes all posts made by users from your blocked list (over rides [Show Blocked User's Posts](https://github.com/xadamxk/HFX/wiki/Thread-Changes#show-blocked-users-posts)).
