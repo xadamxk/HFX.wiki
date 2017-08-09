@@ -20,9 +20,11 @@ Below is a list of every HFX feature hyperlinked to it's appropriate Wiki page:
   * [Hide Signatures](https://github.com/xadamxk/HFX/wiki/General-Changes#hide-signatures)
 * [UserTagging](https://github.com/xadamxk/HFX/wiki/General-Changes#usertagging)
   * [Enable UserTagging](https://github.com/xadamxk/HFX/wiki/General-Changes#enable-usertagging)
+
 [Global Changes](https://github.com/xadamxk/HFX/wiki/Global-Changes)
 * [Hide Location](https://github.com/xadamxk/HFX/wiki/Global-Changes#hide-location)
 * [EasyCite](https://github.com/xadamxk/HFX/wiki/Global-Changes#easycite)
+
 [Thread Changes](https://github.com/xadamxk/HFX/wiki/Thread-Changes)
 * [Post Options](https://github.com/xadamxk/HFX/wiki/Thread-Changes#post-options)
   * [Posts on Thread (PoT) Button](https://github.com/xadamxk/HFX/wiki/Thread-Changes#posts-on-thread-pot-button)
