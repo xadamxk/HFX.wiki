@@ -47,3 +47,10 @@ Below is a list of every HFX feature hyperlinked to it's appropriate Wiki page:
 * [Enhanced SYT](https://github.com/xadamxk/HFX/wiki/Forum-Changes#enhanced-syt)
 * [Hide Closed Threads](https://github.com/xadamxk/HFX/wiki/Forum-Changes#hide-closed-threads)
 * [Hide Thread Ratings in Forums](https://github.com/xadamxk/HFX/wiki/Forum-Changes#hide-thread-ratings-in-forums)
+
+[Private Message Changes](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes)
+* [PM From Post](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pm-from-post)
+* [Quote Stripping](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#quote-stripping)
+* [PM Salutation](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pm-salutation)
+* [PM Signature](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pm-signature)
+* [Deny PM Receipt in Alert Notice](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#deny-pm-receipt-in-alert-notice)
