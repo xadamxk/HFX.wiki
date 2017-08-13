@@ -4,7 +4,7 @@
 ### Advanced Thread Rating in Forums
 * Shows the total/average number of votes for each thread rating (Original Author: Emylbus).
 ### Enhanced SYT
-* Adds a textbox to search a section for threads by certain users (Original Author: Xerotic).
+* Adds a textbox to search a section for threads by specified user (Original Author: Xerotic).
 ### Hide Closed Threads
 * Removes all closed threads in forums.
 ### Hide Thread Ratings in Forums
