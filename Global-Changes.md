@@ -16,7 +16,8 @@
 * Character Counter Adds intelligent character counter to replies. 
 * Counter changes color based on: 
 * Too Low, Good, Clover, Too High ( L33t, Ub3r, Ep1c )
-### HF ToolBar
+# HF ToolBar
+### Enable HF ToolBar
 * Adds a toolbar with various options to the top of HF. 
 * Left: Left of the toolbar has quick links to go to UserCP, Top/Bottom of Page, and quick access to the PM system. 
 * Center: Customizable quick links to your favorite pages on HF. 
@@ -27,6 +28,7 @@
 * Allows you to add shortcuts to the top of HFTB for quick access across the forum. 
 * Name: The name of the section that appears on HFTB. 
 * Link: The link to the matching section name. 
+# Rep Changes
 ### Rep Charts
 * Display graphical information on member's reputation page. 
 * Adds button to Summary/Given pages for quick access between the two pages. 
@@ -35,6 +37,7 @@
 * Uses the notification API to display alerts when you rep'd a user from QuickRep. 
 ### Clickable Rep Links
 * Turns all links in reputation to clickable hyperlinks.
+# Live Preview
 ### Live Preview
 * A live WYSIWYG viewer for HF. 
 * Supported Pages: Quick Reply, Full Edit, New Reply, Thread Compose, and PM Reply. 
