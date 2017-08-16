@@ -5,14 +5,13 @@
 * Shows all threads made by the user.
 ### User's Posts (Posts) Button
 * Shows all posts made by the user.
-
 # SmartQuotes
 ### Enable SmartQuotes
-* Styles quotes so they are easier to distinguish.
-* Colors quote headers red when your username is mentioned.
+* Enhances quotes by adding style & highlights mentioned quotes. 
+* Mentioned Quotes: Changes the quote's color if your username was mentioned. 
+* Always Quote: Allows you to quote the text on closed threads. 
 ### Mention Count
-* Adds a label to the top of threads with the number of times your username was quoted on the page.
-
+* Notifies you (next to thread title) if your username was mentioned on that page.
 # Annoyance Fixers
 ### Limit Image Size in Posts
 * Limits all image sizes in posts so the width always fits within your current screen dimensions.
