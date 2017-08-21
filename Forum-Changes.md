@@ -1,6 +1,6 @@
 # Forum Changes
 
-The Forum Changes section of HFX include changes that help make looking at threads and user information a lot easier.
+The Forum Changes section of HFX include changes that help make looking at threads and viewing user information a lot easier.
 
 ### Table of Contents
 
@@ -28,7 +28,7 @@ After:
 ### Advanced Thread Rating in Forums
 
 Show advanced thread rating information in forums.
-Includes total number of votes along with average rating.  
+Includes the total number of votes along with the average rating.  
 
 Before:
 
@@ -50,19 +50,19 @@ Adds a text box to search a section for threads by specified user. The text box 
 
 ### New Post Links
 
-Adds link to 'latest unread post' to threads.
-When searching your posts, threads with new posts will have a link to latest unread post.
-Threads on homepage will have a link to latest unread post.
+Adds a link to 'latest unread post' to threads.
+When searching your posts, threads with new posts will have a link to the latest unread post.
+Threads on the homepage will have a link to the latest unread post.
 
 ![](http://i.imgur.com/VVRJPuI.png)
 
-Notice how the thread with a new reply has a triangle with the link to a new post, while the thread with no new posts do not show the triangle.
+Notice how the thread with a new reply has a triangle with the link to a new post, while the thread with no new posts does not show the triangle.
 
 *(Original Author: [Xerotix](https://hackforums.net/member.php?action=profile&uid=175033))*
 
 ### Hide Closed Threads
 
-Removes all closed threads in forums. The picture is of the [Ub3r Support Section](https://hackforums.net/forumdisplay.php?fid=140). The threads are removed from your page, meaning if 90% of the threads are locked in your page, you will only result in seeing the remaining 10% on that page.
+Removes all closed threads in forums. The picture is of the [Ub3r Support Section](https://hackforums.net/forumdisplay.php?fid=140). The threads are removed from your page, meaning if 90% of the threads are locked on your page, you will only result in seeing the remaining 10% on that page.
 
 
 Before:
