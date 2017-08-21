@@ -4,7 +4,7 @@ These are settings that effect PMs. They can help you PM users faster and easier
 
 All of the pictures here are in example for you and depending on what you input, can be very different.
 
-## Table of Contents
+# Table of Contents
 
 - [PM From Post](#pm-from-post)
 - [Quote Stripping](#quote-stripping)
@@ -14,7 +14,7 @@ All of the pictures here are in example for you and depending on what you input,
 - [PM Tracking Links](#pm-tracking-links)
 
 
-### PM From Post
+## PM From Post
 
 Allows you to PM someone directly from a post while adding a quote of the post to the PM.
 The script also automatically adds the thread's title to the PM title.
@@ -29,7 +29,7 @@ Actual output (from what would be you):
 
 *(Co-Author: [Xerotic](https://hackforums.net/member.php?action=profile&uid=175033))*
 
-### Quote Stripping
+## Quote Stripping
 
 Removes all but the last quote in a PM conversation. This is stackable and can help conversations in Hack Forums PMs go faster.
 
@@ -43,7 +43,7 @@ Response to the regular pm, but the plugin stripped what would have been the ful
 
 *(Co-Author: [Snorlax](https://hackforums.net/member.php?action=profile&uid=44755))*
 
-### PM Salutation
+## PM Salutation
 
 Allows you to add your very own salutation to private messages.
 
@@ -52,7 +52,7 @@ In the image's case. The salutation is `To whom it may concern,`
 <img src="http://i.imgur.com/W3SOaDq.png" width=600>
 
 
-### PM Signature
+## PM Signature
 
 Allows you to add your very own signature to private messages.
 Use ||| as a line break to have multiple lines in signature.
@@ -62,13 +62,13 @@ Thanks for taking the time to work with me.`
 
 <img src="http://i.imgur.com/QipehQr.png" width=600>
 
-### Deny PM Receipt in Alert Notice
+## Deny PM Receipt in Alert Notice
 
 Allows you to deny the read receipt of a private message
 
 (Original Author: [Emylbus](https://hackforums.net/member.php?action=profile&uid=956054)).
 
-### PM Tracking Links
+## PM Tracking Links
 
 Turns all messages in 'Message Tracking' to clickable hyperlinks pointing towards the specified PM.
 

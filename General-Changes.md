@@ -4,7 +4,7 @@ Toggle default Hack Forums attributes from the HFX extension. You can toggle eve
 
 **Does NOT Support Classic Post Style YET!**
 
-## Table of contents
+# Table of contents
 
 * [Hide Avatar](#hide-avatar)
 * [Hide UserTitle](#hide-usertitle)
@@ -18,7 +18,7 @@ Toggle default Hack Forums attributes from the HFX extension. You can toggle eve
 * [Hide Awards](#hide-awards)
 * [Hide Signatures](#hide-signatures)
 
-### Hide Avatar
+## Hide Avatar
 Hides user avatars while viewing a thread.
 
 Before:
@@ -30,7 +30,7 @@ After:
 <img src="http://i.imgur.com/CqM3hg5.png" width=450>
 
 
-### Hide UserTitle
+## Hide UserTitle
 Hides all usertitles when viewing a thread.
 
 Before:
@@ -42,7 +42,7 @@ After:
 <img src="http://i.imgur.com/KatjM8c.png" width=450>
 
 
-### Hide UserStar
+## Hide UserStar
 Hides all userstars when viewing a thread.
 
 Before:
@@ -54,7 +54,7 @@ After:
 <img src="http://i.imgur.com/10jJEg7.png" width=450>
 
 
-### Hide UserBar
+## Hide UserBar
 Hides all userbars when viewing a thread.
 
 Before:
@@ -66,7 +66,7 @@ After:
 <img src="http://i.imgur.com/CpPkFRW.png" width=450>
 
 
-### Hide Prestige
+## Hide Prestige
 Hides Prestige from post information when viewing a thread.
 
 Before:
@@ -78,7 +78,7 @@ After:
 <img src="http://i.imgur.com/9SIs7Hn.png">
 
 
-### Hide Post Count
+## Hide Post Count
 Hides Post Counts from post information when viewing a thread.
 
 Before:
@@ -90,7 +90,7 @@ After:
 <img src="http://i.imgur.com/ontwI2N.png">
 
 
-### Hide Join Date
+## Hide Join Date
 Hides Join Dates from post information when viewing a thread.
 
 Before:
@@ -102,7 +102,7 @@ After:
 <img src="http://i.imgur.com/YDjBLRX.png">
 
 
-### Hide Reputation
+## Hide Reputation
 Hides Reputations from post information when viewing a thread.
 
 Before:
@@ -114,7 +114,7 @@ After:
 <img src="http://i.imgur.com/hGe9jJZ.png">
 
 
-### Hide Warning Level
+## Hide Warning Level
 Hides Warning Levels from post information when viewing a thread.
 
 Before:
@@ -126,7 +126,7 @@ After:
 <img src="http://i.imgur.com/VmpkF1h.png">
 
 
-### Hide Awards
+## Hide Awards
 Hides Awards from post information when viewing a thread.
 
 Before:
@@ -138,7 +138,7 @@ After:
 <img src="http://i.imgur.com/ExfKLKQ.png">
 
 
-### Hide Signatures
+## Hide Signatures
 Hides Signatures when viewing a thread.
 
 Using Omniscient as an example, everything including the black line in the signature is removed.
@@ -154,7 +154,7 @@ After:
 
 # UserTagging
 
-### Enable UserTagging
+## Enable UserTagging
 * UserTagging allows you to notify a user when you quote(mention) them in a post.
 * Only the first 5 users quoted can be notified per post.
 * Notified users are sent a PM with a link and short summary of the post you tagged them in.
