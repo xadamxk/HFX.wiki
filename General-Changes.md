@@ -40,6 +40,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/KatjM8c.png" width=450>
+
+
 ### Hide UserStar
 Hides all userstars when viewing a thread.
 
@@ -50,6 +52,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/10jJEg7.png" width=450>
+
+
 ### Hide UserBar
 Hides all userbars when viewing a thread.
 
@@ -60,6 +64,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/CpPkFRW.png" width=450>
+
+
 ### Hide Prestige
 Hides Prestige from post information when viewing a thread.
 
@@ -70,6 +76,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/9SIs7Hn.png">
+
+
 ### Hide Post Count
 Hides Post Counts from post information when viewing a thread.
 
@@ -80,6 +88,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/ontwI2N.png">
+
+
 ### Hide Join Date
 Hides Join Dates from post information when viewing a thread.
 
@@ -90,6 +100,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/YDjBLRX.png">
+
+
 ### Hide Reputation
 Hides Reputations from post information when viewing a thread.
 
@@ -100,6 +112,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/hGe9jJZ.png">
+
+
 ### Hide Warning Level
 Hides Warning Levels from post information when viewing a thread.
 
@@ -110,6 +124,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/VmpkF1h.png">
+
+
 ### Hide Awards
 Hides Awards from post information when viewing a thread.
 
@@ -120,6 +136,8 @@ Before:
 After:
 
 <img src="http://i.imgur.com/ExfKLKQ.png">
+
+
 ### Hide Signatures
 Hides Signatures when viewing a thread.
 
@@ -132,7 +150,10 @@ Before:
 After:
 
 <img src="http://i.imgur.com/HKfTcZS.png" width="400">
+
+
 # UserTagging
+
 ### Enable UserTagging
 * UserTagging allows you to notify a user when you quote(mention) them in a post.
 * Only the first 5 users quoted can be notified per post.
