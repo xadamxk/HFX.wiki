@@ -2,7 +2,7 @@
 
 The Forum Changes section of HFX include changes that help make looking at threads and viewing user information a lot easier.
 
-### Table of Contents
+## Table of Contents
 
 - [Online Sorting](#online-sorting)
 - [Advanced Thread Rating in Forums](#advanced-thread-rating-in-forums)
