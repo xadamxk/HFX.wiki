@@ -59,7 +59,9 @@ When the cite button is clicked, a dialogue box will come up, allowing you to ea
 
 <img src="http://i.imgur.com/GXuccSs.png" width="450">
 
-Having [this](https://hackforums.net/showthread.php?tid=5696924) thread cited will give you this text to copy:
+---
+
+Having [this](https://hackforums.net/showthread.php?tid=5696924) thread/post cited will give you this text to copy:
 
 ```
 [url=https://hackforums.net/showthread.php?tid=5696924&pid=55642596#pid55642596][b][Release] HFX: Native Web Extension for Hack Forums [Chrome/FF][/b][/url] by [b][url=https://hackforums.net/member.php?action=profile&uid=1306528]xadamxk[/b][/url]
@@ -68,6 +70,8 @@ Having [this](https://hackforums.net/showthread.php?tid=5696924) thread cited wi
 Resulting in something similar to this:
 
 **[[Release] HFX: Native Web Extension for Hack Forums ](https://hackforums.net/showthread.php?tid=5696924)** by **[xadamxk](https://hackforums.net/member.php?action=profile&uid=1306528)**
+
+That was an example output of the script.
 
 ## User Notes
 
