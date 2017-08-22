@@ -23,7 +23,7 @@ After:
 
 <img src="http://i.imgur.com/oxThkT1.png" width=400>
 
-*(Original Author: [Aveling](https://hackforums.net/member.php?action=profile&uid=3099730)).*
+*(Original Author: [Aveling](https://hackforums.net/member.php?action=profile&uid=3099730))*
 
 ## Advanced Thread Rating in Forums
 
@@ -38,7 +38,7 @@ After:
 
 <img src="http://i.imgur.com/iLECfIZ.png">
 
-*(Original Author: [Emylbus](https://hackforums.net/member.php?action=profile&uid=956054)).*
+*(Original Author: [Emylbus](https://hackforums.net/member.php?action=profile&uid=956054))*
 
 ## Enhanced SYT
 
