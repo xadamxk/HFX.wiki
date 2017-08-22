@@ -35,7 +35,7 @@ After the feature is enabled, browsing a new page will show this on your profile
 
 <img src="http://i.imgur.com/tQUwabC.png">
 
-"Unknown Location" will point to: https://www.hackforums.net/misc.php. Instead of the page you are viewing.
+"Unknown Location" will point to https://www.hackforums.net/misc.php. Instead of the page you are viewing at that moment.
 
 *(Original Author: [Emylbus](https://hackforums.net/member.php?action=profile&uid=956054))*
 
@@ -53,7 +53,7 @@ When the cite button is clicked, a dialogue box will come up, allowing you to ea
 
 - Cite posts by using the cite button in the postbit options.
 
-![](http://i.imgur.com/6rZklnM.png)
+![](http://i.imgur.com/vVUpOu3.png)
 
 - Cite Thread with Author using the cite button on the first post of a thread.
 
@@ -87,30 +87,30 @@ Click the note label to edit. Only you can see the edits you make to other users
 
 Character Counter Adds intelligent character counter to replies.
 
-Counter changes colors based on how many charicters you have in the text box.
+Counter changes colors based on how many characters you have in the text box.
 
 Color can be sorted by:
 
-- Too low (Red, Less than or equal to 34 charicters.)
-- Good (Green, 35 Charicters or more)
-- Clover (Purple, 100 Charicters or more)
-- Too high (Green, 12000 Charicters or more)
-- Too high (Blue, 18000 Charicters or more)
-- Too high (Orange, 24000 Charicters or more)
+- Too low (Red, Less than or equal to 34 characters.)
+- Good (Green, 35 Characters or more)
+- Clover (Purple, 100 Characters or more)
+- Too high (Green, 12000 Characters or more)
+- Too high (Blue, 18000 Characters or more)
+- Too high (Orange, 24000 Characters or more)
 
-Too low, Good, and Clover are all desired lengths to obtain. Too low is not the minimum or the amount of charicters you need to have for a post, however this will help you stop from getting accused of having too short of a message. 
+Too low, Good, and Clover is all desired lengths to obtain. Too low is not the minimum or a number of characters you need to have for a post, however, this will help you stop from getting accused of having too short of a message. 
 
 - ![](http://i.imgur.com/nLWajO2.png)
 
-Good is a good starting point for having a what seems like a longer post. Some people attribute quantity with quality, so having a longer post than Good will help you out. 
+Good is a good starting point for having a what seems like a long post. Some people attribute quantity with quality, so having a longer post than Good will help you out. 
 
 - ![](http://i.imgur.com/nYkhAQn.png)
 
-Lastly, Clover is an award you can optain in hackforums randomly by posting. To be eligible for the award you need to have a minimum of 100 charicters or more. HFX tells you when you reach this threshold for being eligible.
+Lastly, Clover is an award you can obtain in hackforums randomly by posting. To be eligible for the award you need to have a minimum of 100 characters or more. HFX tells you when you reach this threshold for being eligible.
 
 - ![](http://i.imgur.com/svL9WyJ.png)
 
-On the other hand, the Too high thresholds are limits that you want to stay under. There are three limits, L33t (green), ub3r (blue), and Ep1c (orange). Each can be visable by users using the script, however you should only take account of the warnings that relate to you. 
+On the other hand, the Too high thresholds are limits that you want to stay under. There are three limits, L33t (green), ub3r (blue), and Ep1c (orange). Each can be visible by users using the script, however, you should only take account of the warnings that relate to you. 
 
 - ![](http://i.imgur.com/TdXb7Vd.png)
 
@@ -127,7 +127,7 @@ Too Low, Good, Clover, Too High ( L33t, Ub3r, Ep1c )
 Adds a toolbar with various options to the top of HF. Including the following:
 
 Left side:
-- Userpanel Links
+- User panel Links
 - Top and bottom scroll links
 
 Center:
@@ -143,7 +143,7 @@ Example of the Toolbar:
 
 <img src="http://i.imgur.com/duFBEV0.png" width="600">
 
-*click the image to expand, or view the full sized version [here](http://i.imgur.com/duFBEV0.png)*
+*click the image to expand, or view the full-sized version [here](http://i.imgur.com/duFBEV0.png)*
 
 ## Stick HF ToolBar
 
@@ -151,15 +151,15 @@ The Stick HF ToolBar Sticks the toolbar to the top of the screen, so you'll alwa
 
 <img src="http://i.imgur.com/tR1xVB7.png" width="600">
 
-*click the image to expand, or view the full sized version [here](http://i.imgur.com/tR1xVB7.png)*
+*click the image to expand, or view the full-sized version [here](http://i.imgur.com/tR1xVB7.png)*
 
 ## Quick Links
 
-Allows you to add shortcuts to the top of HFTB for quick access across the forum. You can edit the links through the plugin's menu.
+Allows you to add shortcuts to the top of HFTB for quick access to the forum. You can edit the links through the plugin's menu.
 
 <img src="http://i.imgur.com/d1CXzPj.png" width="400">
 
-The name column determines what the text is going to display as on the overlay, while the link column is what the mathing name will refrence to.
+The name column determines what the text is going to display as on the overlay, while the link column is what the matching name will refer to.
 
 # Rep Changes
 
@@ -169,10 +169,10 @@ Display graphical information based on the users shown rep.
 
 <img src="http://i.imgur.com/R99gRur.png" width="600">
 
-The chart works on any page of the users repuation and displays charts for
+The chart works on any page of the user's reputation and displays charts for
 
 - Overall reputation percentage
-- A timeline for all of the users reputation. Sorted by the past week, the past month, and the past 6 months.
+- A timeline for all of the user's reputation. Sorted by the past week, the past month, and the past 6 months.
 
 ## QuickRep
 
@@ -212,6 +212,6 @@ Collapsable View: Allows you to hide the Live Preview output via a small button.
 
 ## Collapse By Default
 
-If enabled, the Live Preview will collapse by default apon loading.
+If enabled, the Live Preview will collapse by default upon loading.
 
 Visibility can be toggled by clicking the collapse icon.
