@@ -1,0 +1,17 @@
+# HFX Recent Changes
+
+Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
+
+# Beta 0.0.2.0
+- New Features
+   - Pretty PMs
+   - SmartQuote Color Customization
+   - SmartQuote Mentions Filter
+- Bug Fixes
+   - PM Changes: Fixed bug that caused PM features (QuoteStripping, PM Signature, PM Salutation) to fail
+   - EasyCite: Changed button to anchor rather than button to match rest of button styles
+   - Online Sorting: Updated for Flat Darkness Theme compatibility
+   - Character Counter: New min char limit is 25, rather than 35
+   - HF ToolBar: Removed settings cog
+   - Live Preview: Parser updated to support multiple hr tags
+   - PM Changes: PM Tracking links now works on all tracking pages rather than just the first
