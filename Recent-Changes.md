@@ -7,6 +7,7 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
    - Pretty PMs
    - SmartQuote Color Customization
    - SmartQuote Mentions Filter
+   - Omnibox Shortcuts
 - Bug Fixes
    - PM Changes: Fixed bug that caused PM features (QuoteStripping, PM Signature, PM Salutation) to fail
    - EasyCite: Changed button to anchor rather than button to match rest of button styles
