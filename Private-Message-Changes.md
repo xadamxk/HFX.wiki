@@ -7,6 +7,7 @@ All of the pictures here are in example for you and depending on what you input,
 # Table of Contents
 
 - [PM From Post](#pm-from-post)
+- [Pretty Pms](#pretty-pms)
 - [Quote Stripping](#quote-stripping)
 - [PM Salutation](#pm-salutation)
 - [PM Signature](#pm-signature)
@@ -28,6 +29,12 @@ Actual output (from what would be you):
 <img src="http://i.imgur.com/FlY9xJb.png" width=600>
 
 *(Co-Author: [Xerotic](https://hackforums.net/member.php?action=profile&uid=175033))*
+
+## Pretty PMs
+
+Changes your PMs to a message like user interface. The feature formats the quote system, so using the [Quote Stripping](#quote-stripping) feature would only result you in seeing the non stripped messages.
+
+<img src="http://i.imgur.com/EB9E8gD.png" width="600">
 
 ## Quote Stripping
 
