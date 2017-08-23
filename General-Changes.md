@@ -17,6 +17,7 @@ Toggle default Hack Forums attributes from the HFX extension. You can toggle eve
 * [Hide Warning Levels](#hide-warning-level)
 * [Hide Awards](#hide-awards)
 * [Hide Signatures](#hide-signatures)
+* [OmniBox](#omnibox)
 
 ## Hide Avatar
 Hides user avatars while viewing a thread.
@@ -159,3 +160,5 @@ After:
 * Only the first 5 users quoted can be notified per post.
 * Notified users are sent a PM with a link and short summary of the post you tagged them in.
 * If you wish to never receive alerts from UserTagging, request to join the UserTag Blacklist **HERE**.
+
+# OmniBox
