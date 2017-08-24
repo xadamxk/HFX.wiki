@@ -2,13 +2,14 @@
 
 # Table of Contents
 
-- [Post Options]()
+- [Post Options](#post-options)
   - [Advanced Rating](#advanced-ratings-thread)
   - [Posts on Thread (PoT) Button](#posts-on-thread-pot-button)
   - [User's Threads (Threads) Button](#users-threads-threads-button)
   - [User's Posts (Posts) Button](#users-posts-posts-button)
 - [Smart Quotes](#smartquotes)
   - [Enable SmartQuotes](#enable-smartquotes)
+    - [SmartQuotes Color](#smartquotes-color)
   - [Mention Count](#mention-count)
 - [Annoyance Fixers](#annoyance-fixers)
   - [Limit Image Size in Posts](#limit-image-size-in-posts)
@@ -30,7 +31,7 @@ This is an extension of [Advanced Thread Rating in Forums](https://github.com/xa
 
 This feature adds a post bit to all posts. When the button, `PoT` is pressed, it filters out all other users posts, except for the users that were pressed.
 
-Before: 
+Before:
 
 <img src="http://i.imgur.com/JOLNAHd.png" width="600">
 
@@ -64,13 +65,21 @@ If another user was tagged(default colors are used):
 
 Another feature is the Always Quote feature. This allows you to quote the text on closed threads, just like quoting a regular quote.
 
+  #### SmartQuotes Color
+
+Change the colors of your SmartQuotes headers.
+
+The first color is the default user color. Default is B1D8BF.
+
+The second color is when a user quotes you, color is CC3636.
+
 ### Mention Count
 
 Notifies you (next to thread title) if your username was mentioned on that page.
 
 ![](http://i.imgur.com/GTOM4CY.png)
 
-Clicking the mention count strips other users posts out of the page, except for the posts that have you mentioned. 
+Clicking the mention count strips other users posts out of the page, except for the posts that have you mentioned.
 
 <img src="http://i.imgur.com/qkKUNSx.png" width="600">
 
@@ -80,7 +89,7 @@ Clicking the mention count strips other users posts out of the page, except for 
 
 ### Limit Image Size in Posts
 
-Limits all image sizes in posts so the width always fits within your current screen dimensions. 
+Limits all image sizes in posts so the width always fits within your current screen dimensions.
 
 <img src="http://i.imgur.com/NlScq2q.png" width="400">
 
@@ -100,7 +109,7 @@ Enabled the FullScreen option in embedded YouTube videos.
 
 ### Show Blocked User's Posts
 
-Automatically shows posts made by users from your blocked list. 
+Automatically shows posts made by users from your blocked list.
 
 ### Hide Blocked User's Posts
 
