@@ -4,9 +4,9 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 # Beta 0.0.2.0
 - New Features
-   - Pretty PMs
+   - [Pretty PMs](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pretty-pms)
    - SmartQuote Color Customization
-   - SmartQuote Mentions Filter
+   - [SmartQuote Mentions Filter](https://github.com/xadamxk/HFX/wiki/Thread-Changes#mention-count)
    - Omnibox Shortcuts
 - Bug Fixes
    - PM Changes: Fixed bug that caused PM features (QuoteStripping, PM Signature, PM Salutation) to fail
