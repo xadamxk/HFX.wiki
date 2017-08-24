@@ -7,7 +7,7 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
    - [Pretty PMs](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pretty-pms)
    - SmartQuote Color Customization
    - [SmartQuote Mentions Filter](https://github.com/xadamxk/HFX/wiki/Thread-Changes#mention-count)
-   - Omnibox Shortcuts
+   - [Omnibox Shortcuts](https://github.com/xadamxk/HFX/wiki/General-Changes#omnibox)
 - Bug Fixes
    - PM Changes: Fixed bug that caused PM features (QuoteStripping, PM Signature, PM Salutation) to fail
    - EasyCite: Changed button to anchor rather than button to match rest of button styles
