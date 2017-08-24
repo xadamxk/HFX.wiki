@@ -2,7 +2,7 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
-# Beta 0.0.2.0
+## Beta 0.0.2.0
 - New Features
    - [Pretty PMs](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pretty-pms)
    - SmartQuote Color Customization
