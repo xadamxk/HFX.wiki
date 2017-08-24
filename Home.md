@@ -18,6 +18,7 @@ Below is a list of every HFX feature(50+) hyperlinked to it's appropriate Wiki p
   * [Hide Warning Level](https://github.com/xadamxk/HFX/wiki/General-Changes#hide-warning-level)
   * [Hide Awards](https://github.com/xadamxk/HFX/wiki/General-Changes#hide-awards)
   * [Hide Signatures](https://github.com/xadamxk/HFX/wiki/General-Changes#hide-signatures)
+  * [Omnibox Shortcuts](https://github.com/xadamxk/HFX/wiki/General-Changes#omnibox)
 * [UserTagging](https://github.com/xadamxk/HFX/wiki/General-Changes#usertagging)
   * [Enable UserTagging](https://github.com/xadamxk/HFX/wiki/General-Changes#enable-usertagging)
 
