@@ -162,3 +162,28 @@ After:
 * If you wish to never receive alerts from UserTagging, request to join the UserTag Blacklist **HERE**.
 
 # OmniBox
+
+Adds a search feature to Chrome's search box.
+
+Typing `hf` and pressing space should trigger the search feature with 3 recomondations.
+
+![](http://i.imgur.com/2zsETLi.png)
+
+The rest of the commands are the following:
+
+Command | Command (other) | Location | Link
+:---:| --- |:--- | ---
+A | Awards | Awards page | https://hackforums.net/myawards.php
+B | Bans | Pans page | https://hackforums.net/bans.php
+G | Groups | The groups tab | https://hackforums.net/showgroups.php
+H | Help | Hackforums help documentation | https://hackforums.net/misc.php?action=help
+M | Mods | Show Mods page | https://hackforums.net/showmods.php
+N | News | Hackforums News section | https://hackforums.net/forumdisplay.php?fid=162
+Neg || Neg reputation log | https://hackforums.net/negreplog.php
+New || New posts | https://hackforums.net/search.php?action=getnew
+S | Search | Search page | https://hackforums.net/search.php
+Staff || Staff page | https://hackforums.net/showstaff.php
+Stats || Statistics | https://hackforums.net/stats.php
+T | Track | Tracking page | https://hackforums.net/private.php?action=tracking
+W | Warning | Warning logs | https://hackforums.net/warnlog.php
+X | HFX | Hackforums Xtention thread | https://hackforums.net/showthread.php?tid=5696924
