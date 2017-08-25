@@ -7,6 +7,10 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
    - SFW Toggle 
    - SmartQuote Color Customization (Body)
    - PM From Post Include Quote Toggle
+- Bug Fixes
+   - Settings: FF settings now scales correctly (thanks Anxuein)
+   - Settings: FF line breaks are now correctly centered (thanks Anxuein)
+   - Settings: Menu now sticks when scrolling through settings (thanks Anxuein)
 
 ## Beta 0.0.2.0
 - New Features
