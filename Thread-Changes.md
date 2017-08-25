@@ -67,11 +67,13 @@ Another feature is the Always Quote feature. This allows you to quote the text o
 
   #### SmartQuotes Color
 
-Change the colors of your SmartQuotes headers.
+Change the colors of your SmartQuotes headers and backgrounds using a hex color picker, as well as an input box for color codes.
 
 The first color is the default user color. Default is B1D8BF.
 
 The second color is when a user quotes you, color is CC3636.
+
+Lastly, the backround color can be changed for all quotes as well. The default color is ADB1A1.
 
 ### Mention Count
 
