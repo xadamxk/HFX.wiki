@@ -6,7 +6,7 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 - New Features
    - SFW Toggle (thanks Anxuein)
    - [SmartQuote Color Customization](https://github.com/xadamxk/HFX/wiki/Thread-Changes#smartquotes-color) (Body)
-   - PM From Post Include Quote Toggle
+   - [PM From Post Include Quote Toggle](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#quote-toggle)
 - Bug Fixes
    - Settings: FF settings now scales correctly (thanks Anxuein)
    - Settings: FF line breaks are now correctly centered (thanks Anxuein)
