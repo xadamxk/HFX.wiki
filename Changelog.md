@@ -4,7 +4,7 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 ## Beta 0.0.2.1
 - New Features
-   - SFW Toggle 
+   - SFW Toggle (thanks Anxuein)
    - SmartQuote Color Customization (Body)
    - PM From Post Include Quote Toggle
 - Bug Fixes
