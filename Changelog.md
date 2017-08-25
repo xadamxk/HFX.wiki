@@ -2,6 +2,12 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
+## Beta 0.0.2.1
+- New Features
+   - SFW Toggle 
+   - SmartQuote Color Customization (Body)
+   - PM From Post Include Quote Toggle
+
 ## Beta 0.0.2.0
 - New Features
    - [Pretty PMs](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pretty-pms)
