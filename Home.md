@@ -63,6 +63,7 @@ Below is a list of every HFX feature(50+) hyperlinked to it's appropriate Wiki p
 
 [Private Message Changes](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes)
 * [PM From Post](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pm-from-post)
+  - [Quote Toggle](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#quote-toggle)
 * [Quote Stripping](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#quote-stripping)
 * [PM Salutation](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pm-salutation)
 * [PM Signature](https://github.com/xadamxk/HFX/wiki/Private-Message-Changes#pm-signature)
