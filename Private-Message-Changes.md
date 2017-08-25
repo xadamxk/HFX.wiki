@@ -7,6 +7,7 @@ All of the pictures here are in example for you and depending on what you input,
 # Table of Contents
 
 - [PM From Post](#pm-from-post)
+  - [Quote Toggle](#quote-toggle)
 - [Pretty Pms](#pretty-pms)
 - [Quote Stripping](#quote-stripping)
 - [PM Salutation](#pm-salutation)
@@ -27,6 +28,10 @@ From the thread:
 Actual output (from what would be you):
 
 <img src="http://i.imgur.com/FlY9xJb.png" width=600>
+
+### Quote Toggle
+
+Quotes in the post to pm can be toggled with the switch in the settings. 
 
 *(Co-Author: [Xerotic](https://hackforums.net/member.php?action=profile&uid=175033))*
 
