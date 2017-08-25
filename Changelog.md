@@ -5,7 +5,7 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 ## Beta 0.0.2.1
 - New Features
    - SFW Toggle (thanks Anxuein)
-   - SmartQuote Color Customization (Body)
+   - [SmartQuote Color Customization](https://github.com/xadamxk/HFX/wiki/Thread-Changes#smartquotes-color) (Body)
    - PM From Post Include Quote Toggle
 - Bug Fixes
    - Settings: FF settings now scales correctly (thanks Anxuein)
