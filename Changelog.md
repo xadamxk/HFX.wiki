@@ -2,6 +2,22 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
+> Recently, Hack Forums upgraded to MyBB 1.8. Due to this upgrade, many of HFX's features have broken. 
+
+> Versions 0.2.0.x are intended to fix these bugs.
+
+## Beta 0.2.0.0
+- New Features
+   - PM From Post: Quote now includes the Post ID (hyperlinked).
+- Fixes
+   - Online List: Updated Ub3r/L33t colors
+   - HFTB: Updated background color
+   - Fixed Hide 'Find' button
+   - Fixed Post Option Buttons (PoT, Threads, Posts)
+   - Fixed PM From Post
+   - Fixed User Notes (Profile/Posts)
+   - Fixed HFX Badges displaying on posts
+
 ## Beta 0.0.2.1
 - New Features
    - SFW Toggle (thanks Anxuein)
