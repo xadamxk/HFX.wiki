@@ -6,6 +6,14 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 > Versions 0.2.0.x are intended to fix these bugs.
 
+## Beta 0.2.0.1 (2017/1/11)
+- Fixes
+   - Online List: Updated staff/admin colors
+   - HFTB: Fixed top/button scroll buttons
+   - Character Counter: Fixed on newreply/compose in source mode
+   - PM Changes: Fixed PM Tracking Links
+   - Easy Cite: Fixed citing (posts/search)
+
 ## Beta 0.2.0.0 (2017/1/10)
 - New Features
    - PM From Post: Quote now includes the Post ID (hyperlinked).
