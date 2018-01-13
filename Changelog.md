@@ -6,6 +6,11 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 > Versions 0.2.0.x are intended to fix these bugs.
 
+## Beta 0.2.0.2 (2017/1/12)
+- Fixes
+   - Rep Charts: Fixed pie/graph charts for received and given pages
+   - Rep Charts: Fixed received and given buttons 
+
 ## Beta 0.2.0.1 (2017/1/11)
 - Fixes
    - Online List: Updated staff/admin colors
