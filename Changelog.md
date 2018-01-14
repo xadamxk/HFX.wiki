@@ -6,6 +6,10 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 > Versions 0.2.0.x are intended to fix these bugs.
 
+## Beta 0.2.0.3 (2017/1/14)
+- Fixes
+   - Smart Quotes: Fixed Always Quote
+
 ## Beta 0.2.0.2 (2017/1/12)
 - Fixes
    - Rep Charts: Fixed pie/graph charts for received and given pages
