@@ -6,7 +6,13 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 > Versions 0.2.0.x are intended to fix these bugs.
 
-## Beta 0.2.0.4 (2017/1/18)
+## Beta 0.2.0.6 (2017/1/18)
+- New Features
+   - Revert Green Stars: Change green user stars to the default yellow star.
+   - Revert Purple Stars: Change purple user stars to the default yellow star.
+   - Revert Green Username: Change green usernames (threads) to the default white.
+
+## Beta 0.2.0.4/5 (2017/1/18)
 **FireFox Support??**
 - Changes to accommodate Mozilla requirements
 
