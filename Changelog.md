@@ -6,6 +6,10 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 > Versions 0.2.0.x are intended to fix these bugs.
 
+## Beta 0.2.1.0 (2017/1/21)
+- New Features
+   - HFX Alerts: Alert system for new features and changes. 
+
 ## Beta 0.2.0.6 (2017/1/18)
 - New Features
    - Revert Green Stars: Change green user stars to the default yellow star.
