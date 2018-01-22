@@ -17,7 +17,7 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
    - Revert Green Names: Change green usernames (threads) to the default white.
 
 ## Beta 0.2.0.4/5 (2017/1/18)
-**FireFox Support??**
+**Official FireFox Support**
 - Changes to accommodate Mozilla requirements
 
 ## Beta 0.2.0.3 (2017/1/14)
