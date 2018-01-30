@@ -9,6 +9,7 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 ## Beta 0.2.1.1 (2017/1/29)
 - Fixes
    - Show Blocked Posts: Fixed Show Blocked Posts (thanks Anxuein).
+   - Removed Changelog Window: Now uses HFX Alerts for change-log alerts.
 - New Features
    - Unread Message Badges: Adds a badge, based on the number of unread messages, to the HFX icon on the browser toolbar.
 
