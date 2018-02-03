@@ -6,6 +6,14 @@ Includes a list of bug fixes, tweaks, new features, and any other changes made t
 
 > Versions 0.2.0.x are intended to fix these bugs.
 
+## Beta 0.2.1.2 (2017/2/03)
+- Fixes
+   - Desktop Notifications: Temporarily disabled (for unread messages) until message storage is fixed. 
+   - Default Settings: Fixed the way default settings are applied.
+- New Features
+   - Infiniscroll Forums: Adds infiniscrolling to forums.
+   - Infiniscroll Threads: Adds infiniscrolling to threads.
+
 ## Beta 0.2.1.1 (2017/1/31)
 - Fixes
    - Show Blocked Posts: Fixed Show Blocked Posts (thanks Anxuein).
