@@ -2,6 +2,12 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
+## Beta 0.2.1.3 (2018/2/05)
+- Fixes
+   - Default Settings Logic: Fixed the broken logic that resulted in some features being unable to turned off (UserNotes, RepCharts, EasyCite, etc).
+- New Features
+   - Remind Me: Send a PM to yourself to remind you of a specific PM (thanks Anxuein). 
+   - Closed Color: Changes the color of closed accounts in threads/profiles so the text is eligible (thanks Anxuein).
 
 ## Beta 0.2.1.2 (2018/2/03)
 - Fixes
