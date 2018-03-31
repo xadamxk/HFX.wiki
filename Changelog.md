@@ -2,6 +2,24 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
+## Beta 0.2.2.0 (2018/3/31)
+- Fixes
+   - Updated OnlineSorting (New Staff Colors)
+- New Features
+   - AlertMenu: tooltip dashboard for new alerts
+
+
+## Beta 0.2.1.5/0.2.1.6 (2018/3/25-2018/3/27)
+- Fixes
+   - April Fools Ban Alert/ Alert Dismissal
+
+
+## Beta 0.2.1.4 (2018/3/20)
+- Fixes
+   - Minor bug fixes
+- New Features
+   - XMPP Integration: Work in Progress
+
 ## Beta 0.2.1.3 (2018/2/05)
 - Fixes
    - Default Settings Logic: Fixed the broken logic that resulted in some features being unable to turn off (UserNotes, RepCharts, EasyCite, etc).
