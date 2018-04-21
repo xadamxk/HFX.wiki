@@ -2,6 +2,17 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
+## Beta 0.2.3.1 (2018/4/16)
+- Fixes
+   - TrustScan Graphs: Now works with Firefox
+   - EasyCite: Automatically copies results to clipboard
+
+## Beta 0.2.3.0 (2018/4/07)
+- Fixes
+   - AlertMenu: No longer clears notifications w/out dismissal
+- New Features
+   - TrustScan Graphs; visualization for TrustScan statistics
+
 ## Beta 0.2.2.0 (2018/3/31)
 - Fixes
    - Updated OnlineSorting (New Staff Colors)
