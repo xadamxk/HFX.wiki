@@ -2,6 +2,13 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
+## Beta 0.2.3.2 (2018/4/16)
+- Fixes
+   - AlertMenu due to site changes
+   - Hide Location due to AlertMenu bug
+   - Tweaked TrustScan Graph Labels
+   - Tweaked HFX Alerts to always on
+
 ## Beta 0.2.3.1 (2018/4/16)
 - Fixes
    - TrustScan Graphs: Now works with Firefox
