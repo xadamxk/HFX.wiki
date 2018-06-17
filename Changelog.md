@@ -2,6 +2,13 @@
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
 
+## Beta 0.2.3.3 (2018/6/16)
+- Fixes
+   - SmartQuotes always being enabled bug
+   - Updated Online Sorting for Sociopaths (red)
+   - Removed code for UserTag (Deprecated due to HFAlerts)
+   - Alert Menu no longer loads if no alerts are present
+
 ## Beta 0.2.3.2 (2018/4/24)
 - Fixes
    - AlertMenu due to site changes
