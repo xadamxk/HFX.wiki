@@ -1,6 +1,11 @@
 # HFX Recent Changes
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
+## Beta 0.2.4.0 (2018/8/12)
+- Fixes
+   - Reps Given button format (after alert for marketplace related reps was added)
+   - Updated Online Sorting for R00t (gray)
+   - User Mentions development begin
 
 ## Beta 0.2.3.3 (2018/6/16)
 - Fixes
