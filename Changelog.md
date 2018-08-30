@@ -1,6 +1,13 @@
 # HFX Recent Changes
 
 Includes a list of bug fixes, tweaks, new features, and any other changes made to HFX.
+## Beta 0.2.5.0 (2018/8/29)
+- Fixes
+   - Fixed postbit button formatting(Quick PM/Rep)
+   - Fixed HF Toolbar padding (Temporary Solution)
+   - Fixed RepCharts (Now displays correct data)
+   - Updated EasyCite (To use, simply click the far right breadcrumb of the navigation bar)
+
 ## Beta 0.2.4.0 (2018/8/12)
 - Fixes
    - Reps Given button format (after alert for marketplace related reps was added)
